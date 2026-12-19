@@ -37,3 +37,15 @@ Antes de usar um modelo baixado em projeto de produção ou venda, conferir as m
 
 ## Anotações
 As anotações de cada aula e os arquivos de exercício ficam neste repositório.
+
+
+## CAMotics — simulador CNC gratuito (salvo em 19/12/2026)
+
+- CAMotics (https://github.com/CauldronDevelopmentLLC/CAMotics): simulador gratuito e de código aberto (licença GPL) de usinagem CNC, tipo um Vericut gratuito.
+- Abre o G-code e mostra em 3D a ferramenta tirando material do bloco.
+- Simula fresa reta, esférica, cônica e outros formatos; mostra o caminho da ferramenta.
+- Permite editar o G-code e a tabela de ferramentas; exporta a peça usinada em STL.
+- Roda em Windows, Mac e Linux.
+- Limites: só 3 eixos, sem torno e sem 5 eixos; não detecta colisão com porta-ferramenta ou fixação.
+- Versão atual 1.2.0, de 2019.
+- Serve para conferir o programa antes de usinar, mas não substitui a conferência na máquina nem os cuidados de segurança.
