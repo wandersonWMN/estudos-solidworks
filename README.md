@@ -49,3 +49,8 @@ As anotações de cada aula e os arquivos de exercício ficam neste repositório
 - Limites: só 3 eixos, sem torno e sem 5 eixos; não detecta colisão com porta-ferramenta ou fixação.
 - Versão atual 1.2.0, de 2019.
 - Serve para conferir o programa antes de usinar, mas não substitui a conferência na máquina nem os cuidados de segurança.
+
+
+## Novidades salvas em 20/12/2026
+
+- **SolidCraft** — https://github.com/tangency-labs/solidcraft — CAD 3D paramétrico gratuito e de código aberto (licença MIT ou Apache-2.0), ativo e com muitas estrelas, para Windows, Mac, Linux e também no navegador sem instalar. Serve para estudar modelagem de peças, montagens, desenho técnico com cotas e lista de materiais, e principalmente chapa metálica: flange, dobra, planificação (unfold) e exportação do planificado em DXF. Também abre e exporta STEP e STL, útil para ligar SolidWorks, chapa dobrada e impressora 3D. Atenção: é um programa independente, não é SolidWorks nem ligado a outro fabricante de CAD, e é fornecido "como está", sem garantia; por enquanto é só para estudar/testar com peça fictícia, conferir medidas e fator K na peça real antes de fabricar qualquer coisa e nunca usar dados internos da empresa nele.
