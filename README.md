@@ -54,3 +54,14 @@ As anotações de cada aula e os arquivos de exercício ficam neste repositório
 ## Novidades salvas em 20/12/2026
 
 - **SolidCraft** — https://github.com/tangency-labs/solidcraft — CAD 3D paramétrico gratuito e de código aberto (licença MIT ou Apache-2.0), ativo e com muitas estrelas, para Windows, Mac, Linux e também no navegador sem instalar. Serve para estudar modelagem de peças, montagens, desenho técnico com cotas e lista de materiais, e principalmente chapa metálica: flange, dobra, planificação (unfold) e exportação do planificado em DXF. Também abre e exporta STEP e STL, útil para ligar SolidWorks, chapa dobrada e impressora 3D. Atenção: é um programa independente, não é SolidWorks nem ligado a outro fabricante de CAD, e é fornecido "como está", sem garantia; por enquanto é só para estudar/testar com peça fictícia, conferir medidas e fator K na peça real antes de fabricar qualquer coisa e nunca usar dados internos da empresa nele.
+
+
+## BenchUp — SketchUp gratuito para marcenaria (salvo em 21/12/2026)
+
+O BenchUp é um programa gratuito e de código aberto (licença MIT) de modelagem 3D no estilo SketchUp, focado em marcenaria e móveis. Roda direto no navegador, sem instalar, e também tem instalador para Windows, Mac e Linux. Faz medir, cotar, lista de corte, estimativa de custo e importa arquivo .skp do SketchUp.
+
+Ressalvas: é projeto novo, focado em marcenaria e móveis, não é um SketchUp completo para qualquer uso. A importação do .skp traz a geometria, mas pode não abrir tudo; textura e cena ficam de fora. No computador de casa, que já está com a CPU no limite, a versão do navegador pode pesar; testar com calma. Nada foi instalado.
+
+- Projeto oficial: https://github.com/zerobuck3d/benchup
+- Para testar no navegador: abrir a página do projeto e clicar no botão "Try BenchUp in your browser".
+- Para baixar o instalador do Windows: na página do projeto, clicar em "Download for Windows x64" ou abrir a aba Releases e baixar o arquivo de instalação.
