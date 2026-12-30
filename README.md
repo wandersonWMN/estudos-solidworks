@@ -65,3 +65,14 @@ Ressalvas: é projeto novo, focado em marcenaria e móveis, não é um SketchUp 
 - Projeto oficial: https://github.com/zerobuck3d/benchup
 - Para testar no navegador: abrir a página do projeto e clicar no botão "Try BenchUp in your browser".
 - Para baixar o instalador do Windows: na página do projeto, clicar em "Download for Windows x64" ou abrir a aba Releases e baixar o arquivo de instalação.
+
+
+## NanoEls — torno manual virando CNC (salvo em 30/12/2026)
+
+Projeto gratuito e de código aberto (licença MIT) que transforma torno manual em algo perto de CNC: motor de passo no fuso, encoder no eixo e plaquinha com tela. Você escolhe o passo na tela e ele faz rosca automática, até de várias entradas, desbaste em várias passadas, faceamento e cone, com limite de curso — sem trocar engrenagem a cada rosca.
+
+- Projeto oficial: https://github.com/kachurovskiy/nanoels
+- O programa é grátis, mas as peças custam: na versão mais simples, o projeto estima uns 90 euros de hardware (motor de passo Nema 23 com driver, encoder, Arduino Nano ou ESP32, tela e peças impressas em 3D).
+- Você mesmo monta a eletrônica e adapta o motor no torno; o projeto traz lista de peças, arquivos da placa e passo a passo, tudo em inglês.
+- É projeto de hobby, sem garantia: montar errado pode danificar o equipamento e causar acidente. Não é CNC industrial.
+- Para baixar o projeto oficial: abrir o link, clicar no botão verde Code → Download ZIP → extrair → abrir a pasta e ler o README.
