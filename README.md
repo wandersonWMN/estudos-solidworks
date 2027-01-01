@@ -76,3 +76,12 @@ Projeto gratuito e de código aberto (licença MIT) que transforma torno manual 
 - Você mesmo monta a eletrônica e adapta o motor no torno; o projeto traz lista de peças, arquivos da placa e passo a passo, tudo em inglês.
 - É projeto de hobby, sem garantia: montar errado pode danificar o equipamento e causar acidente. Não é CNC industrial.
 - Para baixar o projeto oficial: abrir o link, clicar no botão verde Code → Download ZIP → extrair → abrir a pasta e ler o README.
+
+
+## Novidades salvas em 01/01/2027
+
+### Maiyulao CAD — ler, medir e conferir desenhos DWG/DXF com IA
+- Projeto: maiyulao-collective/maiyulao-cad — https://github.com/maiyulao-collective/maiyulao-cad
+- O que é: ferramenta gratuita e de código aberto (AGPL-3.0) que funciona localmente, sem precisar do AutoCAD, para ler, desenhar e medir arquivos DWG/DXF, levantar quantidades (contagem de blocos, comprimentos e áreas em CSV/JSON), conferir cotas e diferenças entre revisões e converter DWG em PDF pesquisável. Também pode ser ligada a um agente de IA para ler o desenho pelos números reais, e não por foto da tela.
+- Por que é útil para você: ajuda a estudar desenhos mecânicos, conferir medidas e levantar quantidades para custos, combinando com o SolidCraft e a planificação de chapa já salvos aqui.
+- Ressalvas: só estudar por enquanto, nada foi instalado. É um projeto novo e que muda rápido; confira sempre unidade e escala do desenho e revise manualmente quantidades importantes antes de usar para compra ou fabricação. Usar com agente de IA pode exigir conta/plano/chave com custo. Nunca use desenho interno da empresa sem autorização.
